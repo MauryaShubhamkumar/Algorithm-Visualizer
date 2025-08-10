@@ -1,0 +1,24 @@
+/* Custom styles */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.bar {
+    width: 10px;
+    background-color: #3498db; /* Default bar color */
+    margin: 0 2px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.bar.comparing {
+    background-color: #e74c3c; /* Red for comparing/searching bounds */
+}
+
+.bar.found {
+    background-color: #f1c40f; /* Yellow for found/pivot/mid-pointer */
+}
+
+.bar.sorted {
+    background-color: #2ecc71; /* Green for sorted */
+}
